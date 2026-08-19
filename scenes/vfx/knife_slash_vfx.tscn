@@ -1,0 +1,11 @@
+[gd_scene load_steps=2 format=3 uid="uid://vfx_knife01"]
+
+[ext_resource type="Script" path="res://scripts/vfx/animated_sprite_vfx.gd" id="1"]
+
+[node name="KnifeSlashVFX" type="AnimatedSprite2D"]
+z_index = 2
+script = ExtResource("1")
+frames_folder = "res://assets/characters/knife_cat/skill/normal_skill"
+follow_owner = true
+match_owner_size = true
+front_offset = 46.0

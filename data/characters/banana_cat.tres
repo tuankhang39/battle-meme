@@ -1,0 +1,31 @@
+[gd_resource type="Resource" script_class="CharacterData" format=3 uid="uid://dnwh5uxj2hnsk"]
+
+[ext_resource type="Script" uid="uid://jvas3i0r82l5" path="res://scripts/resources/character_data.gd" id="1"]
+[ext_resource type="PackedScene" uid="uid://vfx001" path="res://scenes/vfx/banana_slash_vfx.tscn" id="2"]
+[ext_resource type="PackedScene" uid="uid://vfx002" path="res://scenes/vfx/peel_trap_vfx.tscn" id="3"]
+[ext_resource type="PackedScene" uid="uid://vfx003" path="res://scenes/vfx/banana_barrage_vfx.tscn" id="4"]
+
+[resource]
+script = ExtResource("1")
+id = "banana_cat"
+display_name = "Banana Cat"
+sprite_folder = "res://assets/characters/banana_cat"
+max_health = 99999.0
+move_speed = 220.0
+skill_1_name = "Banana Slap"
+skill_1_cooldown = 0.0
+skill_1_damage = 12.0
+skill_1_scene = ExtResource("2")
+skill_2_name = "Peel Trap"
+skill_2_cooldown = 0.0
+skill_2_damage = 8.0
+skill_2_range = 180.0
+skill_2_type = 3
+skill_2_effect = 1
+skill_2_effect_duration = 1.5
+skill_2_scene = ExtResource("3")
+skill_3_name = "Banana Barrage"
+skill_3_cooldown = 0.0
+skill_3_damage = 35.0
+skill_3_range = 300.0
+skill_3_scene = ExtResource("4")

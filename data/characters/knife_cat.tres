@@ -1,0 +1,40 @@
+[gd_resource type="Resource" script_class="CharacterData" load_steps=5 format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/character_data.gd" id="1"]
+[ext_resource type="PackedScene" uid="uid://vfx_knife01" path="res://scenes/vfx/knife_slash_vfx.tscn" id="2"]
+[ext_resource type="PackedScene" uid="uid://vfx_knife02" path="res://scenes/vfx/knife_skill2_vfx.tscn" id="3"]
+[ext_resource type="PackedScene" uid="uid://vfx_knife03" path="res://scenes/vfx/knife_ultimate_vfx.tscn" id="4"]
+
+[resource]
+script = ExtResource("1")
+id = "knife_cat"
+display_name = "Knife Cat"
+character_class = 1
+sprite_folder = "res://assets/characters/knife_cat"
+sprite_scale = 0.32
+max_health = 99999.0
+move_speed = 250.0
+skill_1_name = "Knife Slash"
+skill_1_cooldown = 0.0
+skill_1_damage = 15.0
+skill_1_range = 55.0
+skill_1_type = 0
+skill_1_effect = 0
+skill_1_effect_duration = 0.0
+skill_1_scene = ExtResource("2")
+skill_2_name = "Blade Storm"
+skill_2_cooldown = 0.0
+skill_2_damage = 18.0
+skill_2_range = 160.0
+skill_2_type = 1
+skill_2_effect = 2
+skill_2_effect_duration = 1.2
+skill_2_scene = ExtResource("3")
+skill_3_name = "Vortex Cut"
+skill_3_cooldown = 0.0
+skill_3_damage = 40.0
+skill_3_range = 280.0
+skill_3_type = 2
+skill_3_effect = 1
+skill_3_effect_duration = 1.0
+skill_3_scene = ExtResource("4")

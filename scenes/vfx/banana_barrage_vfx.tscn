@@ -1,0 +1,12 @@
+[gd_scene format=3 uid="uid://vfx003"]
+
+[ext_resource type="Script" path="res://scripts/vfx/animated_sprite_vfx.gd" id="1"]
+
+[node name="BananaBarrageVFX" type="AnimatedSprite2D"]
+z_index = 2
+script = ExtResource("1")
+frames_folder = "res://assets/characters/banana_cat/skill/ultimate"
+follow_owner = false
+match_owner_size = true
+front_offset = 300.0
+travel_speed = 500.0

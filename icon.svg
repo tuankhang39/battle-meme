@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
+  <rect width="128" height="128" rx="24" fill="#1a1a2e"/>
+  <ellipse cx="64" cy="72" rx="28" ry="40" fill="#f4d03f"/>
+  <circle cx="64" cy="52" r="22" fill="#ffeaa7"/>
+  <circle cx="58" cy="48" r="4" fill="#2d3436"/>
+  <circle cx="70" cy="48" r="4" fill="#2d3436"/>
+  <text x="64" y="118" text-anchor="middle" font-size="14" fill="#fff" font-family="sans-serif">MEME</text>
+</svg>
